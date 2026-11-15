@@ -1,0 +1,15 @@
+﻿# Fichiers temporaires
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Parametres personnels VS Code
+.vscode/
+
+# Fichiers temporaires Power BI
+~$*.pbix
+
+# Fichiers de sauvegarde
+*.bak
+*.old

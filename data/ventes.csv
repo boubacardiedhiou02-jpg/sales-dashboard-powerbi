@@ -1,0 +1,11 @@
+Date;Commande;Produit;Categorie;Region;Quantite;Prix_Unitaire;Cout_Unitaire;Canal
+2025-01-05;CMD001;Ordinateur;Informatique;Nord;2;800;550;Web
+2025-01-08;CMD002;Souris;Accessoires;Sud;10;25;12;Magasin
+2025-01-12;CMD003;Clavier;Accessoires;Est;5;45;20;Web
+2025-02-03;CMD004;Ecran;Informatique;Ouest;3;250;160;Magasin
+2025-02-10;CMD005;Ordinateur;Informatique;Est;1;800;550;Web
+2025-02-15;CMD006;Casque;Accessoires;Nord;8;60;30;Web
+2025-03-02;CMD007;Ecran;Informatique;Sud;4;250;160;Magasin
+2025-03-11;CMD008;Clavier;Accessoires;Ouest;7;45;20;Web
+2025-03-20;CMD009;Casque;Accessoires;Est;6;60;30;Magasin
+2025-03-25;CMD010;Ordinateur;Informatique;Nord;2;800;550;Web
