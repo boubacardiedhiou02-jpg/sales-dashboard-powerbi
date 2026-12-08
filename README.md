@@ -78,5 +78,5 @@ It focuses on sales performance analysis, revenue tracking, profitability and in
 
 ## 👤 Auteur
 
-Projet réalisé dans le cadre d'un portfolio Data Analytics.
+Boubacar DIEDHIOU
 
